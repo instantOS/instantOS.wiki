@@ -5,7 +5,7 @@ This is a place for HOWTOs and Guides maintained by the community (that is you!)
  while on your way to enlightenment, you may consider the more official resources, too:
 
  - [FAQ](https://instantos.io/faq.html)
- - [Roadmap](https://github.com/orgs/instantOS/projects/1)
+ - [Roadmap](https://github.com/instantOS/instantOS/projects/1)
  - [Documentation](https://instantos.io/documentation)
 
 Here is some topics that need articles:
