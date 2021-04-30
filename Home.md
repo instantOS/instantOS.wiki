@@ -17,4 +17,5 @@ Here is some topics that need articles:
  - Nvidia Madness
  - Compiling instantWM
  - Updating from the AUR
+ - Fixing installation Errors
  - ...
