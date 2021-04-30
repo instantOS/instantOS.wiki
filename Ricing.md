@@ -58,7 +58,7 @@ TBD
 
 - Rofi is a window switcher, Application launcher and dmenu replacement
 - Themes can be found at `/usr/share/rofi/themes/`
-- To run custom themes, you can change the default appmenu script (`config/instantos/default/appmenu`) to the following
+- To run custom themes, you can change the default appmenu script (`~/.config/instantos/default/appmenu`) to the following
 `rofi -show drun -modi drun -theme PATH_TO_RASI_FILE -me-select-entry '' -me-accept-entry 'MousePrimary'`, replacing `PATH_TO_RASI_FILE` with absolute path to rasi file
 
 
