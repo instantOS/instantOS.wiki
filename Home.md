@@ -2,12 +2,14 @@ Welcome to the instantOS Community wiki!
 
 This is a place for HOWTOs and Guides maintained by the community (that is you!).
 
- while on your way to enlightenment, you may consider the more official resources, too:
+While on your way to enlightenment, you may consider the more official resources, too:
 
  - [FAQ](https://instantos.io/faq.html)
  - [Roadmap](https://github.com/instantOS/instantOS/projects/1)
  - [Documentation](https://instantos.io/documentation)
- - [Ricing](https://github.com/instantOS/instantOS/wiki/Ricing)
+
+Topics:
+ - [Ricing and Customization](https://github.com/instantOS/instantOS/wiki/Ricing)
 
 Here is some topics that need articles:
 
@@ -18,4 +20,5 @@ Here is some topics that need articles:
  - Compiling instantWM
  - Updating from the AUR
  - Fixing installation Errors
+ - Manual Disk Encryption Manual
  - ...
