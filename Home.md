@@ -7,10 +7,10 @@ This is a place for HOWTOs and Guides maintained by the community (that is you!)
  - [FAQ](https://instantos.io/faq.html)
  - [Roadmap](https://github.com/instantOS/instantOS/projects/1)
  - [Documentation](https://instantos.io/documentation)
+ - [Ricing](https://github.com/instantOS/instantOS/wiki/Ricing)
 
 Here is some topics that need articles:
 
- - Ricing
  - Streaming
  - Gaming
  - Hidden Features
