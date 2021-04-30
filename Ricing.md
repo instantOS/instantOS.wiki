@@ -7,7 +7,7 @@ Currently, several programs can be riced: `instantWM`, `instantMENU`, `dunst`, `
 ### Resume
 
 - InstantWM is themed by changing `~/.Xresources` and disabling `Auto theming` in instantSETTINGS
-- Every time there's a change in `~/.Xresources` you need to run `xrdb ~/.Xresources'
+- Every time there's a change in `~/.Xresources` you need to run ```xrdb ~/.Xresources'```
 - Example values can be found at [instantNIX repo](https://github.com/instantOS/instantNIX/blob/master/utils/Xresources) and at [instantRICE unofficial theme store](https://uvera.github.io/instantrice/)
 
 ### Values explained
