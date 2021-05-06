@@ -9,7 +9,7 @@ Currently, several programs can be riced: `instantWM`, `instantMENU`, `dunst`, `
 - InstantWM is themed by changing `~/.Xresources` and disabling `Autotheming` in `instantSETTINGS -> Appearance -> Autotheming`
 - Every time there's a change in `~/.Xresources` you need to run ```xrdb ~/.Xresources'```
 - Example values can be found at [instantNIX repo](https://github.com/instantOS/instantNIX/blob/master/utils/Xresources) and at [instantRICE unofficial theme store](https://uvera.github.io/instantrice/)
-- The contents of the status in the top right can be replaced disabling `Status bar` in `instantSETTINGS -> instantOS -> Status bar`, and after that it's customized through xsetname just like dwm.
+- The contents of the status in the top right can be replaced disabling `Status bar` in `instantSETTINGS -> instantOS -> Status bar`, and after that it's customized through `xsetroot -name "text here"` just like dwm.
 
 
 ### Values explained
