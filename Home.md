@@ -21,4 +21,5 @@ Here is some topics that need articles:
  - Updating from the AUR
  - Fixing installation Errors
  - Manual Disk Encryption Manual
+ - Simple Guide to making and using /home and other partitions
  - ...
