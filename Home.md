@@ -9,8 +9,11 @@ While on your way to enlightenment, you may consider the more official resources
  - [Documentation](https://instantos.io/documentation)
 
 Topics:
- - [Ricing and Customization](https://github.com/instantOS/instantOS/wiki/Ricing)
+ - [Ricing and Customization] 
 
+Videos: ([Here you will find instructional videos about InstantOS and InstantWM](https://github.com/instantOS/instantOS/wiki/Videos))
+
+- 
 Here is some topics that need articles:
 
  - Streaming
