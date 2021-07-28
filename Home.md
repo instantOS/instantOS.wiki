@@ -11,7 +11,6 @@ While on your way to enlightenment, you may consider the more official resources
 Topics:
  - ([Ricing and Customization](https://github.com/instantOS/instantOS/wiki/Ricing))
 
-Videos: 
 - ([Instructional videos about InstantOS and InstantWM](https://github.com/instantOS/instantOS/wiki/Videos))
 
 Here is some topics that need articles:
