@@ -1,4 +1,4 @@
-Hier you find videos about InstantOS and InstantWM
+Videos about InstantOS and InstantWM
 
 [Instalation of InstantOS](https://www.youtube.com/watch?v=2tVUnIUndWg)
 
